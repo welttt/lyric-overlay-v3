@@ -1,0 +1,4 @@
+Taruh gambar (.png .jpg .jpeg .bmp .gif) di folder ini untuk fitur "Gambar lirik".
+Gambar khusus satu lagu: buat sub-folder bernama persis seperti di overlay, contoh:
+  images\Nama Artis - Judul Lagu\foto1.jpg
+Pengaturan > Gambar > Sumber gambar > Folder "images".

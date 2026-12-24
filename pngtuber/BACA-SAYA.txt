@@ -1,0 +1,10 @@
+FOLDER PNGTUBER
+Satu folder = satu karakter. Contoh:
+  pngtuber\NamaKarakter\idle.png    gambar saat diam (wajib)
+  pngtuber\NamaKarakter\talk.png    gambar saat bicara (mulut terbuka)
+  pngtuber\NamaKarakter\blink.png   gambar berkedip (boleh tidak ada)
+Nama file lain yang dikenali: diam / bicara / kedip. Format png, jpg, bmp, gif.
+Kalau talk.png tidak ada, gambar diam dipakai dan karakter hanya goyang.
+Gambar lepas juga boleh: Nama.png, atau Nama_idle.png + Nama_talk.png.
+Gunakan PNG transparan. Folder Contoh-Biru dan Contoh-Pink boleh dihapus.
+Setelah menambah karakter: Ctrl+Alt+O > PNGTuber > Muat ulang.

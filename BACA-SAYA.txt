@@ -1,0 +1,409 @@
+LYRIC OVERLAY - cara pakai (Windows 10 / 11)
+
+VERSI 23: TAMPILAN DIRAPIKAN
+  Menu kiri setinggi jendela, pratinjau pindah ke atas halaman, ikon dan huruf gaya Windows 11,
+  saklar, slider, dan pilihan diperhalus, tombol disusun sebaris, kartu musik diperbarui.
+  Mode atur posisi baru: panel petunjuk dengan tombol Simpan, Reset, Tengahkan lirik.
+  CATATAN: belum dicoba di Windows. Kalau ada error, lihat error.log.
+
+OPTIMASI TAMBAHAN - fitur tetap sama
+  - FPS bawaan diturunkan: efek latar 20, gerakan 24, animasi 45. Berlaku juga untuk
+    settings.json yang masih memakai angka bawaan lama. Ubah di Pengaturan > Performa (FPS).
+  - Timer "Fitur ekstra" berhenti kalau semua fiturnya mati.
+  - PNGTuber berjalan setengah kecepatan saat diam; gambar besar di-decode sesuai ukuran tampil.
+  - Animasi kartu musik 15 fps dengan kecepatan gerak yang sama.
+  - Bayangan, cahaya, blur, piringan hitam, bentuk melayang, dan gelembung liquid
+    digambar dengan cara yang lebih ringan.
+  CATATAN: ditulis tanpa bisa dijalankan di Windows. Kalau ada error, lihat error.log.
+
+TAMBAH FONT
+  Pengaturan > Font > "Tambah font...". Pilih file .ttf atau .otf; file disalin ke folder
+  "fonts" dan langsung bisa dipakai. Cara lama (salin manual) tetap bisa.
+
+VERSI 22: ANIMASI KARTU MUSIK
+  Pengaturan > Kartu musik > "Animasi di kartu": Kucing lari, Astronot bulan, Ikan berenang,
+  Roket antariksa, atau Ganti tiap lagu. Berhenti saat musik dijeda. Kecepatan bisa diatur.
+
+VERSI 21: SHORTCUT SENDIRI, PRATINJAU, ANIMASI DAN FONT BARU
+  SHORTCUT (Pengaturan > Shortcut)
+    Klik kotak tombol, tekan kombinasi baru (pakai Ctrl, Alt, atau Win; F1-F24 boleh sendiri).
+    Esc = batal, Delete = kosongkan. Kalau kombinasi sudah dipakai fungsi lain, keduanya bertukar.
+    Tulisan "bentrok" = kombinasi dipakai aplikasi lain. Aksi baru (bawaan kosong): animasi
+    sebelumnya, animasi acak on/off, coba animasi, font berikutnya.
+    Daftar TOMBOL di bawah adalah bawaan.
+  PRATINJAU (di bagian atas jendela Pengaturan)
+    Cermin langsung dari lirik di layar. Arahkan kursor ke nama animasi atau font untuk
+    mencobanya tanpa memilih. "Putar berulang" hanya jalan saat musik berhenti.
+  ANIMASI BARU
+    Kategori Spesial (16): Tada, Detak jantung, Karet gelang, Agar-agar, Menggelinding, dll.
+    Kategori Sandi (8): Matrix, Braille, Morse, Rune, Yunani.
+  FONT BARU (beserta preset gayanya)
+    Poppins, Montserrat, Lora, Bitter, Inter, DM Sans, TeX Gyre Chorus, TeX Gyre Adventor.
+  CATATAN: versi ini ditulis tanpa bisa dijalankan di Windows. Kalau ada error, lihat error.log
+    (baris "shortcut", "preview", atau "settings window") dan kabari barisnya.
+
+VERSI 20: TAMPILAN BARU (modern, rapi, bisa diganti tema)
+  Gaya kaca (liquid glass) diganti desain datar yang bersih di semua jendela aplikasi:
+  Pengaturan, PNGTuber, Panel pemutar (Ctrl+Alt+M), kartu musik di layar, dan menu ikon tray.
+  Menu Pengaturan
+    Menu di kiri dikelompokkan: LIRIK (Animasi, Efek huruf, Gerakan, Pindah lokasi, Gambar),
+    TEKS (Font, Ukuran teks, Warna, 3D & Outline), OVERLAY (Tampilan, Kartu musik, Performa)
+    dan APLIKASI (Tema). Tiap halaman punya judul dan keterangan singkat. Tombol utama
+    "Coba animasi" selalu ada di bawah.
+    Highlight huruf dan Huruf meloncat dipindah ke halaman baru "Efek huruf".
+  Tema (Pengaturan > Tema)
+    10 tema siap pakai (Gelap, Midnight, Hitam, Nord, Hutan, Mawar, Senja, Terang, Kertas, Mint)
+    dan "Ikuti Windows" (gelap atau terang mengikuti Windows). Semua jendela berubah langsung.
+    Warna aksen: pilih dari 12 warna, atau warna sendiri lewat roda warna.
+    Warna latar dan panel bisa diatur sendiri (jadi tema Kustom). Warna teks menyesuaikan
+    otomatis supaya tetap terbaca di tema gelap maupun terang.
+    Bentuk sudut: Bulat, Sedang, atau Tajam.
+  Kartu musik (Pengaturan > Kartu musik)
+    Bentuk kartu: Klasik, Kapsul (bulat panjang), Kompak (kecil, tombol putar saja), Poster (tegak,
+    sampul besar), Strip tipis (satu baris ramping).
+    Bentuk sampul: Kotak bulat, Lingkaran, Kotak tajam (dipakai saat piringan hitam mati).
+    Sudut kartu: Bulat, Sedang, Tajam (Kapsul selalu bulat penuh).
+    Variasi latar: Gradien, Solid, Aksen (mengikuti warna aksen kartu atau warna lagu, teks menyesuaikan),
+    Garis tepi (latar tipis dengan garis warna aksen).
+    Tersimpan di settings.json (cardLayout, cardArt, cardCorner, cardLook).
+  Catatan: pilihan tema lama (kaca) tidak dibawa; aplikasi mulai dari tema Gelap.
+    Tema disimpan di settings.json (uiTheme, uiTop, uiBottom, uiAccent, uiRadius).
+  Berkas baru: Theme.ps1 (gaya dan tema bersama). Harus satu folder dengan LyricOverlay.ps1.
+  CATATAN: versi ini ditulis tanpa bisa dijalankan di Windows. Kalau ada error, lihat error.log
+    (baris yang diawali "tema" atau "settings window") dan kabari barisnya.
+
+1. Klik kanan file ZIP > Extract All.
+2. Dobel klik LyricOverlay.exe (harus satu folder dengan LyricOverlay.ps1).
+   Kalau muncul peringatan SmartScreen: More info > Run anyway.
+3. Putar lagu di Spotify, YouTube (Chrome/Edge), atau pemutar lain.
+4. Buka game dalam mode BORDERLESS / WINDOWED FULLSCREEN.
+   Mode "Exclusive Fullscreen" akan menutupi overlay.
+
+ATUR POSISI
+  Ctrl+Alt+E (atau tombol di Pengaturan), geser lirik dan kartu
+  dengan mouse, lalu tekan Ctrl+Alt+E lagi untuk menyimpan.
+
+TOMBOL (Ctrl + Alt + ...)
+  O        pengaturan
+  E        atur / kunci posisi
+  H        tampil / sembunyikan semua
+  K        kartu musik on/off
+  S        ganti gaya
+  P        preset posisi lirik bawah / tengah / atas
+  ,  .     lirik diperlambat / dipercepat
+  -  =     huruf lebih kecil / besar
+  B        latar gelap on/off
+  A        semua animasi on/off
+  N        ganti animasi lirik
+  I        gambar bersama lirik on/off
+  U        ganti animasi gambar
+  C        warna lirik otomatis mengikuti lagu on/off
+  Q        keluar
+
+LIRIK SENDIRI
+  Lirik diambil otomatis dari lrclib.net (butuh internet).
+  Kalau tidak ada atau salah, taruh file .lrc di folder "lyrics"
+  dengan nama persis seperti yang tampil di overlay:
+  lyrics\Nama Artis - Judul Lagu.lrc
+
+KALAU ADA MASALAH
+  Cek file error.log di folder ini.
+
+WARNA DAN UKURAN
+  Pengaturan > Warna: pilih target, lalu klik/geser di roda warna.
+  Pengaturan > Ukuran teks: persempit "Lebar area" agar teks turun.
+  Saat mode atur posisi (Ctrl+Alt+E), tarik kotak pojok untuk ubah ukuran.
+
+FONT
+  Pengaturan > Font. Font sendiri (.ttf/.otf) taruh di folder "fonts".
+
+3D
+  Pengaturan > Teks 3D. Tombol cepat: Ctrl+Alt+D ganti tipe 3D.
+  Pengaturan > Tampilan: sembunyikan nama penyanyi atau lirik berikutnya.
+
+BARU
+  Teks 3D > Rotasi perspektif (X, Y, Z, FoV).
+  Gerakan: gerak saat lirik tampil. Kartu musik: piringan dan warna kartu.
+  Warna: gradien dan warna kartu/aplikasi.
+  Folder "fonts" berisi font bawaan beserta lisensinya.
+
+OUTLINE DAN PINDAH LOKASI
+  Tab "3D & Outline": garis tepi huruf. Tab "Pindah lokasi": pola dan titik.
+  Ctrl+Alt+G ganti pola perpindahan.
+
+
+BARU (versi 10)
+  ANIMASI KETIK & POP: Pengaturan > Animasi > kategori "Ketik & Pop".
+    Typewriter (huruf muncul satu per satu dengan garis kursor di bawah huruf
+    berikutnya; ada versi pelan, cepat, naik, 3D, dan + Pop tiap kata).
+    Scale Pop (teks membesar melewati ukuran lalu mengendap; ada versi lembut,
+    blur, 3D, putar, dan Scale Pop kata: tiap kata muncul sambil membal).
+  PINDAH LOKASI diperbaiki: meluncur halus (ease in-out, 60 fps), tidak lagi
+    patah kalau pengaturan diubah saat bergerak.
+    Tab "Pindah lokasi" > "Efek saat berpindah":
+    - Panah halus: panah dan garis putus-putus menunjuk ke tempat tujuan.
+    - Perspektif otomatis: teks miring menghadap tengah layar sesuai posisinya
+      dan condong ke arah gerak saat meluncur. Kekuatan bisa diatur (0-200%).
+      Aktif hanya kalau pola perpindahan bukan "Tetap di tempat".
+
+  KOLASE KINETIK (versi 11): Pengaturan > Animasi > kategori "Kolase".
+    Tiap kata punya ukuran sendiri (kata pendek seperti "I" dibuat sangat besar),
+    tersusun rata tengah, muncul satu per satu sambil membal, dengan bayangan
+    berlapis. Warna "Lirik" = isi huruf, warna "Efek" = bayangan.
+    Tips: font Archivo Black atau Anton, Warna Efek kuning, latar tosca.
+
+OPTIMASI (versi 12) - ringan di CPU dan RAM, fitur dan tampilan sama
+  - Berjalan di prioritas rendah dan mode hemat daya (core efisiensi),
+    jadi tidak merebut CPU dari game. Matikan: di settings.json ubah
+    "eco" menjadi false.
+  - Gerakan latar (hujan kode, bentuk) memakai transform, bukan layout ulang
+    tiap frame. Kecepatan frame-nya bisa diturunkan: "fxFps" di settings.json
+    (bawaan 30, coba 20 untuk lebih hemat).
+  - Kalau tidak ada musik diputar lebih dari 20 detik, animasi tanpa henti
+    (hujan kode, bentuk, gerak teks, pelangi) beristirahat sendiri dan
+    lanjut otomatis begitu musik diputar. Saat jendela Pengaturan terbuka
+    atau mode atur posisi aktif, animasi tetap jalan agar bisa dilihat.
+  - Timer hanya bekerja bila ada yang berubah (50 ms saat lirik bergerak,
+    lebih jarang saat jeda). Pembaruan lirik, kartu, dan simpan pengaturan
+    tidak lagi dikerjakan berulang tanpa perlu.
+  - Memori dikembalikan ke Windows secara berkala. Sampul album di-decode
+    kecil. Unduhan lirik dibatalkan dan ditutup rapi.
+
+HIGHLIGHT HURUF (versi 13)
+  Pengaturan > Efek huruf > "Highlight huruf". Huruf (atau kata) yang sedang
+  dinyanyikan diberi sorotan sendiri. Tombol cepat: Ctrl+Alt+J ganti gaya.
+  Warna sorotan: tombol "Atur warna highlight" (roda warna, target "Highlight").
+  Memilih warna saat highlight mati otomatis menyalakannya.
+  Gaya yang tersedia:
+    Huruf: warna | kotak | garis bawah | warna + garis bawah | pelangi
+    Kata:  warna | kotak | garis bawah | pelangi
+    Kombinasi: kata kotak lembut + huruf warna
+               kata warna + huruf kotak
+               kata garis bawah + huruf warna
+  Pelangi: tiap huruf (atau kata) baru mendapat warna berbeda.
+  Kotak memilih warna huruf gelap atau terang sendiri agar tetap terbaca.
+  Bisa dipadukan dengan animasi, 3D, outline, dan gradien seperti biasa.
+
+VERSI 14: FPS, HURUF MELONCAT, ANIMASI, FONT, WARNA DETAIL
+  FPS (Pengaturan > Performa (FPS))
+    Empat slider: FPS animasi lirik dan lompat (15-144), FPS gerakan tanpa
+    henti/gradien/pelangi (10-60), FPS efek latar (5-60), dan seberapa sering
+    lirik + highlight dicek (10-60). Ada paket cepat Hemat / Seimbang / Halus.
+    Untuk game, pilih Hemat. Animasi huruf tetap berjalan dengan tempo yang sama
+    berapa pun angkanya.
+  HURUF MELONCAT (Pengaturan > Efek huruf > "Huruf meloncat")
+    Tiap huruf yang dinyanyikan punya salinan yang melompat di atas baris.
+    10 gaya: Lompat, Pantul ganda, Salto, Zoom pop, Goyang, Pegas,
+    Jatuh memantul, Melayang halus, Koin, Karet. Atur tinggi, lama, pembesaran,
+    cahaya, dan warna cahaya. Tombol cepat Ctrl+Alt+L. Memilih gaya otomatis
+    menyalakan highlight huruf. Hemat: hanya 5 kotak teks yang dipakai ulang,
+    posisi huruf dihitung sekali per baris.
+  ANIMASI BARU
+    Kategori Energi (24 animasi), 12 gerakan tanpa henti baru, 7 gaya huruf
+    baru (Hex, Simbol, Garis, Alfabet, Bulatan, Panah, Acak urut), 6 variasi
+    Ketik & Pop, dan 5 mode highlight baru.
+  FONT
+    11 font baru (Bebas Neue, Pacifico, Lobster, Press Start 2P, Righteous,
+    Bangers, Monoton, Bungee, Audiowide, Staatliches, Creepster) beserta
+    preset gayanya. Kotak pencarian font, ketebalan huruf (Tipis sampai
+    Hitam), besar-kecil huruf, besar dan kekuatan bayangan teks.
+  WARNA DETAIL
+    Roda warna kini punya slider Rona, Kepekatan, Terang/gelap, dan Opasitas,
+    plus tombol "Reset warna ini". Target baru: Teks dalam kotak, Cahaya huruf,
+    Bayangan teks, Lirik berikutnya, Info judul, Latar gelap, Warna 3D.
+  CATATAN: versi ini ditulis tanpa bisa dijalankan di Windows. Kalau ada
+  error, lihat file log di folder aplikasi dan kabari barisnya.
+
+VERSI 15: GAMBAR BERSAMA LIRIK
+  Pengaturan > tab "Gambar". Nyalakan "Tampilkan gambar setiap kali lirik muncul"
+  (bawaan mati). Tombol cepat: Ctrl+Alt+I nyala/mati, Ctrl+Alt+U ganti animasi gambar.
+  Setiap baris lirik yang muncul membawa gambar yang masuk dengan animasinya sendiri.
+  Sumber gambar
+    Sampul album (bawaan), atau gambar sendiri dari folder "images"
+    (berurutan atau acak, ganti tiap baris). Format: png, jpg, bmp, gif.
+    Gambar khusus per lagu: images\Nama Artis - Judul Lagu\ (nama sama seperti file lirik).
+    Kalau folder kosong, sampul album dipakai.
+  Animasi masuk gambar (20 pilihan)
+    "Sama dengan animasi lirik" = gambar bergerak persis seperti lirik yang sedang
+    dipakai. Pilihan lain: Pop, Luncur, Naik, Jatuh memantul, Putar masuk, Flip, Zoom
+    besar, Karet, Salto, Pegas, Pusaran, Tirai, Jungkir, dll. Ada slider jeda (0-1000 ms)
+    kalau gambar mau muncul sedikit setelah lirik.
+  Gerak terus-menerus: Diam, Melayang, Denyut, Ayun, Putar terus, Detak cepat
+    (ikut beristirahat saat tidak ada musik, dan ikut pengaturan kecepatan gerak).
+  Posisi: di kiri lirik, di kanan lirik, di atas lirik, atau Latar belakang (besar dan redup
+    di belakang teks). Di kiri/kanan, teks dipersempit otomatis supaya tidak tertimpa gambar.
+  Bentuk: kotak bulat, lingkaran, kotak tajam. Ukuran, kepekatan, garis tepi, bayangan bisa diatur.
+  Catatan: animasi Kolase tidak memakai gambar kecuali posisi Latar belakang.
+
+  WARNA OTOMATIS MENGIKUTI LAGU
+    Pengaturan > Warna > "Warna lirik otomatis mengikuti lagu" (atau Ctrl+Alt+C).
+    Warna lirik diambil dari warna paling kuat di sampul album, jadi berganti sendiri
+    tiap lagu. Kalau sampul belum ada, warna dibuat dari judul lagu (judul yang sama
+    selalu dapat warna yang sama). Sampul hitam putih menghasilkan lirik putih.
+    Memilih warna "Lirik" sendiri di roda warna mematikan opsi ini.
+
+  KOLASE VARIATIF (versi 15)
+    Kategori Kolase kini punya 13 animasi. Baru: Kolase campur, tegak, vertikal, acak arah,
+    dua warna, miring campur, rata kiri, rata kanan, dan Kolase variatif (semua digabung).
+    Kata bisa berdiri TEGAK (vertikal) di satu sisi sementara kata lain mendatar di baris;
+    sisi, kata yang tegak, rata baris, dan arah masuknya diacak tiap baris lirik.
+    Pengaturan > Animasi > kartu "Kolase":
+      Cegah huruf menumpuk  semua kata diukur dulu (termasuk bayangan) dan diperkecil
+                            otomatis sampai muat, jadi tidak saling menimpa. Matikan untuk
+                            tampilan lama yang boleh rapat.
+      Jarak antar kata      0-300% (naikkan kalau masih terasa rapat)
+      Ukuran kata dasar     50-150%
+      Variasi ukuran        0% = semua kata sama besar, 200% = beda jauh
+      Arah kata             Sesuai animasi / Mendatar saja / Campur / Tegak saja
+      Perataan baris        Tengah / Kiri / Kanan / Acak tiap baris
+      Tombol "Coba kolase"  memutar contoh (memakai Kolase variatif kalau animasi yang
+                            dipilih bukan kolase).
+  CATATAN: versi ini ditulis tanpa bisa dijalankan di Windows. Kalau ada error, lihat
+  error.log di folder aplikasi dan kabari barisnya.
+
+ANIMASI NGODING
+  Pengaturan > Animasi > kategori "Ngoding": JavaScript, Python, C++, HTML, dan campur
+  (ganti bahasa tiap baris). Lirik diketik seperti kode: penutup kurung/tag muncul
+  otomatis, lalu isinya diketik. Tips: pilih font Anonymous Pro.
+
+PANEL PEMUTAR DAN ANTREAN (Ctrl+Alt+M atau menu ikon tray)
+  Tombol garis tiga: ganti Lirik / Antrean. Geser panel dengan mouse.
+  Antrean hanya untuk Spotify dan pemilik app harus Premium. Sekali saja:
+  1. Buka developer.spotify.com/dashboard > Create app.
+  2. Redirect URI: http://127.0.0.1:8898/callback   API: Web API.
+  3. Salin Client ID, tempel di tab Antrean, klik ikon sambung, setujui.
+  File spotify.json berisi kunci login Anda, jangan dibagikan.
+
+FITUR EKSTRA (klik kanan ikon tray > Fitur ekstra, bawaan mati)
+  Lyric Memory: Ctrl+Alt+F, tersimpan di lyric-memory.csv.
+  Beat / Whisper: mengikuti suara PC (termasuk suara game).
+  Screensaver: setelah 3 menit tanpa keyboard/mouse (gamepad tidak dihitung).
+  Lama idle dan gaya tiap monitor: ubah di extras.json, lalu buka ulang aplikasi.
+
+VERSI 16: ANIMASI INSTAGRAM (komentar lalu pindah ke Note profil)
+  Pengaturan > Animasi > kategori "Instagram" (6 animasi):
+    Komentar IG ke Note   lirik DIKETIK di kotak komentar Instagram, tombol "Kirim"
+                          menyala lalu ditekan, komentar muncul di daftar komentar,
+                          hatinya di-like, lalu salinannya TERBANG ke bubble Note di atas
+                          foto profil. Komentar lama tetap ada dan naik ke atas.
+    Komentar IG saja      hanya bagian kotak komentar sampai komentar terkirim dan di-like.
+    Note IG               lirik diketik langsung di bubble Note di atas foto profil.
+    Versi "acak" (Komentar IG ke Note acak / saja acak): tiap komentar memakai nama pengguna
+    karangan dan foto profil acak. Foto diambil dari folder "images" kalau ada, kalau tidak
+    berupa gradasi warna acak. Kotak komentar dan Note tetap memakai sampul album.
+    Tiap animasi punya versi terang (tema putih) selain tema gelap.
+  Foto profil = sampul album lagu yang sedang diputar (kalau belum ada, gradasi warna).
+  Nama pengguna = nama penyanyi, ditulis seperti nama akun (huruf kecil tanpa spasi).
+  Komentar TIDAK hilang: tiap baris lirik menjadi komentar baru di bawah komentar lama, yang
+  naik ke atas (daftar dipotong dengan pudar di bagian atas). Daftar dikosongkan saat lagu ganti.
+  Pengaturan > Animasi > kartu "Instagram": Tinggi daftar komentar (80-700 px) dan Besar
+  tampilan Instagram (40-250%). Salinan komentar terbang ke Note, komentar aslinya tetap di daftar.
+  Durasi menyesuaikan panjang baris lirik: baris pendek diputar lebih cepat supaya selesai
+  sebelum lirik berikutnya. Slider "Kecepatan" dan "Ukuran teks" ikut berpengaruh.
+  Tips: lebarkan area lirik (Atur posisi dan ukuran) supaya komentar dan Note terbaca besar.
+  Animasi ini memakai area yang sama dengan Kolase, jadi warna teks lirik dan 3D tidak dipakai
+  (warna mengikuti tampilan Instagram). Gambar bersama lirik tidak ikut tampil.
+  CATATAN: versi ini ditulis tanpa bisa dijalankan di Windows. Kalau ada error, lihat
+  error.log di folder aplikasi (baris yang diawali "instagram:") dan kabari barisnya.
+
+VERSI 17: ANIMASI VS CODE (lirik diketik sebagai kode di jendela editor)
+  Pengaturan > Animasi > kategori "VS Code" (10 animasi):
+    VS Code JavaScript / Python / C++ / HTML, tiap bahasa punya tema gelap (Dark+) dan terang (Light+).
+    VS Code acak bahasa: bahasanya diacak sekali tiap lagu, lalu tetap sama sampai lagu ganti.
+  Tampilan: kotak jendela VS Code lengkap dengan title bar (menu dan tombol jendela), activity bar,
+    tab nama file, breadcrumb, nomor baris, dan status bar biru di bawah.
+  Cara kerja:
+    - Nama file di tab diambil dari judul lagu (contoh: bohemian_rhapsody.js).
+    - Baris 1 adalah komentar berisi penyanyi dan judul lagu.
+    - Tiap baris lirik diketik sebagai satu baris kode baru di bawah baris sebelumnya:
+        JavaScript  console.log("lirik");
+        Python      print("lirik")
+        C++         std::cout << "lirik" << std::endl;
+        HTML        <p>lirik</p>  (tag berganti-ganti: p, h1, h2, span, li, div, b, em)
+    - Tanda kutip, kurung, dan tag penutup muncul otomatis begitu bagian pembukanya selesai diketik,
+      kursor berkedip di antaranya, lalu isi lirik diketik. Kode berwarna seperti VS Code asli.
+    - Baris lama tetap ada dan editor ikut naik (scroll) saat baris baru masuk. Nomor baris
+      terus bertambah. Daftar dikosongkan saat lagu ganti. Baris instrumen (musik saja) jadi komentar.
+    - "Ln 7, Col 24" di status bar ikut bergerak mengikuti ketikan.
+    - Durasi menyesuaikan panjang baris lirik, jadi baris pendek selesai sebelum lirik berikutnya.
+      Slider "Kecepatan" ikut berpengaruh.
+  Pengaturan > Animasi > kartu "Instagram dan VS Code":
+    Tinggi daftar komentar / editor VS Code (80-700 px): makin tinggi, makin banyak baris kode terlihat.
+    Besar tampilan Instagram / VS Code (40-250%).
+  Tips: lebarkan area lirik (Atur posisi dan ukuran) supaya jendela editor terbaca besar. Baris lirik
+    yang panjang melebarkan jendela otomatis, lalu jendela dikecilkan agar muat di area lirik.
+  Animasi ini memakai area yang sama dengan Kolase dan Instagram, jadi warna teks lirik, font, dan 3D
+    tidak dipakai (warna mengikuti tema VS Code). Gambar bersama lirik tidak ikut tampil.
+  CATATAN: versi ini ditulis tanpa bisa dijalankan di Windows. Kalau ada error, lihat error.log
+    di folder aplikasi (baris yang diawali "vscode:") dan kabari barisnya.
+
+VERSI 18: ATUR VS CODE / INSTAGRAM DENGAN DITARIK + ANIMASI LIQUID
+  ATUR DENGAN DITARIK (seperti atur posisi lirik)
+    Cara 1: Pengaturan > Animasi > kartu "Instagram dan VS Code" > tombol
+            "Atur VS Code di layar" atau "Atur Instagram di layar".
+    Cara 2: pilih animasi VS Code / Instagram, lalu tekan Ctrl+Alt+E.
+    Di mode atur posisi jendela VS Code / Instagram tampil lengkap (langsung jadi,
+    tanpa animasi ketik) dan dibungkus KOTAK BIRU:
+      - tarik di dalam kotak            pindahkan jendela ke mana saja di area lirik
+      - tarik bulatan di pojok kanan bawah, atau putar roda mouse   ubah ukuran
+      - tarik batang di tengah garis bawah   ubah tinggi (jumlah baris kode / komentar)
+    Tulisan di atas kotak menunjukkan ukuran (%) dan tinggi (px) saat ini.
+    Tekan Ctrl+Alt+E lagi (atau "Kunci posisi") untuk menyimpan. Posisi tersimpan di
+    settings.json (igX, igY, igSize, igHeight) dan dipakai semua animasi VS Code / Instagram.
+    Kotak abu-abu/kuning lama (pojok kanan bawah layar lirik) tetap untuk mengubah area lirik.
+    Tips: jendela hanya bisa digeser di dalam area lirik. Tekan "Area lirik layar penuh"
+    supaya bebas digeser ke seluruh layar. "Reset posisi dan ukuran" mengembalikan ke tengah.
+    Jendela tidak bisa dibesarkan melebihi area lirik; lebarkan areanya dulu kalau perlu.
+
+  ANIMASI LIQUID (Pengaturan > Animasi > kategori "Liquid")
+    Lirik biasa (10): Jeli cair, Tetes jatuh, Mencair, Riak air, Gelembung naik,
+      Terisi cairan, Cipratan, Pusaran cair, Cair mengalir, Goyang cair.
+      Kekuatannya ikut slider "Kekuatan animasi", kecepatannya ikut "Kecepatan animasi".
+    Jendela (7): VS Code liquid (gelap, terang, acak bahasa) dan Komentar IG ke Note liquid
+      (gelap, terang), Komentar IG saja liquid, Note IG liquid.
+      Jendela muncul seperti jeli (membal memantul), tiap baris baru membuat jendela bergoyang
+      kecil, gelembung warna cair melayang lembut di belakang, dan riak air menyebar
+      saat baris selesai ditulis.
+    Pengaturan > Animasi > kartu "Instagram dan VS Code":
+      "Gelembung cair melayang di belakang jendela" nyala/mati (matikan kalau ingin lebih ringan)
+      "Kekuatan efek liquid pada jendela" 20-200%
+    Gerakan tanpa henti baru (Pengaturan > Gerakan): Cair kental, Tetesan, Ombak cair.
+  CATATAN: versi ini ditulis tanpa bisa dijalankan di Windows. Kalau ada error, lihat error.log
+    di folder aplikasi (baris yang diawali "scene", "liquid", "vscode:" atau "instagram:")
+    dan kabari barisnya.
+
+VERSI 19: PNGTUBER (karakter bereaksi pada suara mikrofon, bisa ganti karakter tiap bicara)
+  Buka: tombol "PNGTuber" di bawah jendela Pengaturan, atau klik kanan ikon tray > PNGTuber...
+  Cara kerja:
+    - Karakter memakai gambar "diam" saat kamu tidak bicara, lalu berganti ke gambar "bicara"
+      dan melompat-lompat kecil saat mikrofon menangkap suaramu. Kalau ada gambar "kedip",
+      karakter berkedip sendiri saat diam.
+    - Yang dibaca adalah mikrofon bawaan Windows (Pengaturan Windows > Suara > Input).
+    - Ganti karakter saat bicara: pilih "Urut" atau "Acak". Setiap kali kamu mulai bicara
+      lagi setelah hening (lama hening diatur di "Hening sebelum dianggap bicara baru"),
+      karakter berganti dengan efek pop atau putar. Pilih "Mati" kalau mau ganti manual.
+    - Ganti manual: Ctrl+Alt+]  karakter berikutnya, Ctrl+Alt+[  karakter sebelumnya,
+      atau pilih dari daftar di jendela PNGTuber.
+  Menambah karakter: satu folder di dalam folder "pngtuber" = satu karakter.
+      pngtuber\NamaKarakter\idle.png    gambar diam (wajib)
+      pngtuber\NamaKarakter\talk.png    gambar bicara (mulut terbuka)
+      pngtuber\NamaKarakter\blink.png   gambar berkedip (boleh tidak ada)
+    Nama lain yang dikenali: diam / bicara / kedip. Gambar lepas juga boleh (Nama.png, atau
+    Nama_idle.png + Nama_talk.png). Pakai PNG transparan. Setelah menambah karakter, klik
+    "Muat ulang". Ada dua karakter contoh (Contoh-Biru dan Contoh-Pink), boleh dihapus.
+  Pengaturan di jendela PNGTuber:
+    Ambang suara: naikkan kalau karakter bicara sendiri karena bising, turunkan kalau suaramu
+      tidak terdeteksi. Garis biru di bawahnya menunjukkan level suara mikrofon secara langsung.
+    Ukuran, Goyang saat bicara (0-200%), Efek saat berganti, Cermin (balik kiri-kanan).
+    Animasi gerak: matikan centangnya supaya karakter benar-benar diam (tanpa goyang, napas,
+      atau efek jeli). Gambar tetap berganti diam/bicara/kedip, dan karakter tetap bisa
+      berganti, hanya tanpa gerakan.
+    Atur posisi: tombol "Atur posisi dan ukuran" atau Ctrl+Alt+Y, lalu seret karakter dan putar
+      roda mouse untuk ukuran, tekan Ctrl+Alt+Y lagi untuk menyimpan. Di luar mode itu, karakter
+      tidak menghalangi klik (mouse menembus ke game).
+    Ctrl+Alt+T: tampil / sembunyikan karakter. Semua tersimpan di pngtuber.json.
+  Kalau karakter tidak bergerak: cek apakah garis level di jendela PNGTuber bergerak saat kamu
+    bicara. Kalau tulisan "Mikrofon tidak ditemukan" muncul, set mikrofon bawaan di Windows
+    lalu klik "Cari mikrofon lagi".
+  CATATAN: versi ini ditulis tanpa bisa dijalankan di Windows. Kalau ada error, lihat error.log
+    di folder aplikasi (baris yang diawali "pngtuber") dan kabari barisnya.

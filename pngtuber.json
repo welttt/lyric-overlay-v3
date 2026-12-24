@@ -1,0 +1,14 @@
+﻿{
+    "bounce":  100,
+    "x":  1380,
+    "auto":  1,
+    "y":  850,
+    "anim":  true,
+    "gap":  2,
+    "sens":  15,
+    "size":  360,
+    "char":  "Contoh-Pink",
+    "fx":  0,
+    "flip":  false,
+    "enabled":  false
+}

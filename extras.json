@@ -1,0 +1,29 @@
+{
+    "saver":  false,
+    "emoji":  false,
+    "ghost":  false,
+    "saverMinutes":  3,
+    "whisper":  false,
+    "multi":  false,
+    "monitors":  [
+                     {
+                         "font":  "Segoe UI",
+                         "color":  "#FF22D3EE",
+                         "place":  "Bottom",
+                         "size":  40
+                     },
+                     {
+                         "font":  "Georgia",
+                         "color":  "#FFFFD166",
+                         "place":  "Center",
+                         "size":  52
+                     },
+                     {
+                         "font":  "Consolas",
+                         "color":  "#FF7CFF9B",
+                         "place":  "Top",
+                         "size":  34
+                     }
+                 ],
+    "beat":  false
+}
